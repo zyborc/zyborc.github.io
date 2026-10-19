@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+
+# Legacy site and design mockups (kept locally, not published)
+aistudio/
+claude_mockup/
+blog-design.jsx
+files (1).zip
+
+# Local Claude Code launch config
+.claude/

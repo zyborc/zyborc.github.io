@@ -1,0 +1,161 @@
+.hero__lead,
+.post-summary,
+.prose {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.15rem;
+}
+
+.prose h2,
+.prose h3,
+.prose h4 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.prose p,
+.prose ul,
+.prose ol,
+.prose pre,
+.prose-table-wrap {
+  margin: 0 0 1rem;
+}
+
+.prose code,
+.tag,
+.card__meta {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+.prose pre code,
+.prose-code-block code {
+  display: block;
+  color: #f8fbff;
+  line-height: 1.72;
+  font-size: 0.96rem;
+}
+
+.prose pre code.hljs,
+.prose-code-block code.hljs {
+  background: transparent;
+  padding: 0;
+}
+
+.prose pre .hljs-comment,
+.prose pre .hljs-quote,
+.prose-code-block .hljs-comment,
+.prose-code-block .hljs-quote {
+  color: #6b7f9f;
+  font-style: italic;
+}
+
+.prose pre .hljs-keyword,
+.prose pre .hljs-selector-tag,
+.prose pre .hljs-section,
+.prose pre .hljs-name,
+.prose pre .hljs-built_in,
+.prose-code-block .hljs-keyword,
+.prose-code-block .hljs-selector-tag,
+.prose-code-block .hljs-section,
+.prose-code-block .hljs-name,
+.prose-code-block .hljs-built_in {
+  color: #7dd3fc;
+}
+
+.prose pre .hljs-title,
+.prose pre .hljs-title.class_,
+.prose pre .hljs-title.function_,
+.prose-code-block .hljs-title,
+.prose-code-block .hljs-title.class_,
+.prose-code-block .hljs-title.function_ {
+  color: #f8fbff;
+}
+
+.prose pre .hljs-string,
+.prose pre .hljs-attr,
+.prose pre .hljs-template-tag,
+.prose pre .hljs-template-variable,
+.prose-code-block .hljs-string,
+.prose-code-block .hljs-attr,
+.prose-code-block .hljs-template-tag,
+.prose-code-block .hljs-template-variable {
+  color: #86efac;
+}
+
+.prose pre .hljs-number,
+.prose pre .hljs-literal,
+.prose pre .hljs-symbol,
+.prose pre .hljs-bullet,
+.prose-code-block .hljs-number,
+.prose-code-block .hljs-literal,
+.prose-code-block .hljs-symbol,
+.prose-code-block .hljs-bullet {
+  color: #f9a8d4;
+}
+
+.prose pre .hljs-variable,
+.prose pre .hljs-params,
+.prose pre .hljs-property,
+.prose-code-block .hljs-variable,
+.prose-code-block .hljs-params,
+.prose-code-block .hljs-property {
+  color: #c4b5fd;
+}
+
+.prose pre .hljs-operator,
+.prose pre .hljs-punctuation,
+.prose-code-block .hljs-operator,
+.prose-code-block .hljs-punctuation {
+  color: #bfdbfe;
+}
+
+.prose pre .hljs-meta,
+.prose pre .hljs-meta .hljs-keyword,
+.prose-code-block .hljs-meta,
+.prose-code-block .hljs-meta .hljs-keyword {
+  color: #fbbf24;
+}
+
+.prose-table-wrap {
+  overflow-x: auto;
+  border: 1px solid rgba(96, 165, 250, 0.16);
+  border-radius: 1.2rem;
+  background: rgba(8, 19, 39, 0.42);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.prose-table {
+  width: 100%;
+  min-width: 32rem;
+  border-collapse: collapse;
+}
+
+.prose-table thead {
+  background: rgba(37, 99, 235, 0.16);
+}
+
+.prose-table th,
+.prose-table td {
+  padding: 0.9rem 1rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.prose-table th {
+  color: #f8fbff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.prose-table td {
+  color: #d7e5fb;
+}
+
+.prose-table tbody tr:nth-child(even) {
+  background: rgba(15, 23, 42, 0.16);
+}
+
+.prose-table tbody tr:last-child td {
+  border-bottom: 0;
+}
