@@ -40,6 +40,29 @@ const About = () => {
         </div>
       </section>
 
+      {/* Video Introduction */}
+      <section className="py-20 px-6 border-b border-gray-900 bg-black">
+        <div className="max-w-5xl mx-auto">
+          <div className="font-mono text-sm text-cyan-400 mb-6">// video_introduction</div>
+          <h2 className="text-3xl md:text-5xl font-bold text-white tracking-tight mb-10">
+            My path in under two minutes.
+          </h2>
+          <div className="relative">
+            <div className="absolute -inset-1 bg-gradient-to-r from-cyan-500/20 via-blue-500/20 to-purple-500/20 rounded-2xl blur-xl" />
+            <video
+              className="relative w-full aspect-video rounded-2xl border border-gray-800 bg-gray-950 shadow-2xl"
+              src="/videos/introduction.mp4"
+              poster="/videos/introduction-poster.jpg"
+              controls
+              playsInline
+              preload="none"
+            >
+              Your browser does not support embedded videos.
+            </video>
+          </div>
+        </div>
+      </section>
+
       {/* Content Grid */}
       <section className="py-24 px-6 bg-black">
         <div className="max-w-7xl mx-auto">
