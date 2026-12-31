@@ -1,0 +1,1 @@
+import{c as o,r as t}from"./index-B1-QQtaC.js";import{g as r}from"./blog-lNUHPv1V.js";const s=[["path",{d:"M7 7h10v10",key:"1tivn9"}],["path",{d:"M7 17 17 7",key:"1vkiza"}]],c=o("arrow-up-right",s),i=()=>t.useMemo(()=>r(),[]);export{c as A,i as u};
